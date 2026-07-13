@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Barba de Respeito | Blumenau - SC</title>
+  <meta name="description" content="Barbearia Barba de Respeito em Blumenau - SC. Cortes masculinos, barba, acabamento e agendamento pelo WhatsApp.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Barbershop",
+      "name": "Barbearia Barba de Respeito",
+      "image": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&q=85",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "R. Mal. Deodoro, 357 - Velha",
+        "addressLocality": "Blumenau",
+        "addressRegion": "SC",
+        "postalCode": "89036-300",
+        "addressCountry": "BR"
+      },
+      "telephone": "+5547999999999",
+      "priceRange": "$$"
+    }
+
+  </script>
+
+  <style>
+    :root {
+      --primary: #000000;
+      --secondary: #f5ab56;
+      --bg: #0a0a0a;
+      --surface: #121212;
+      --card: #1a1a1a;
+      --text: #ffffff;
+      --muted: #a1a1aa;
+      --border: rgba(245, 171, 86, 0.15);
+      --accent-gradient: linear-gradient(135deg, #f5ab56 0%, #d97706 100%);
+      --transition: all 400ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .serif {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--secondary);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 120px 0;
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 24px 0;
+      transition: var(--transition);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid transparent;
+    }
+
+    header.scrolled {
+      padding: 16px 0;
+      background: rgba(10, 10, 10, 0.8);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--secondary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: var(--transition);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-links a:hover {
+      color: var(--secondary);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: var(--secondary);
+      color: var(--primary);
+      border: none;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.1);
+      box-shadow: 0 8px 24px rgba(245, 171, 86, 0.2);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: #fff;
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--secondary);
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      min-height: 800px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 30%;
+      background: linear-gradient(to top, var(--bg), transparent);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+    }
+
+    .hero h1 {
+      font-size: clamp(48px, 8vw, 84px);
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: var(--muted);
+      margin-bottom: 40px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+    }
+
+    /* Sections */
+    .section-tag {
+      color: var(--secondary);
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      display: block;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: clamp(32px, 5vw, 44px);
+      margin-bottom: 16px;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      max-width: 600px;
+      font-size: 18px;
+      margin-bottom: 64px;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--card);
+      padding: 40px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--secondary);
+      background: #1f1f1f;
+    }
+
+    .service-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .service-price {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--secondary);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(245, 171, 86, 0.1);
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      color: var(--secondary);
+    }
+
+    /* Gallery - Asymmetric */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: repeat(2, 300px);
+      gap: 16px;
+    }
+
+    .gallery-item {
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+    .gallery-item:nth-child(1) {
+      grid-column: span 2;
+    }
+
+    .gallery-item:nth-child(2) {
+      grid-row: span 2;
+    }
+
+    .gallery-item:nth-child(5) {
+      grid-column: span 2;
+    }
+
+    /* Team */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+    }
+
+    .team-card {
+      border-radius: 20px;
+      overflow: hidden;
+      background: var(--card);
+      group-hover: grayscale(0);
+      border: 1px solid var(--border);
+    }
+
+    .team-img {
+      height: 350px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .team-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(100%);
+      transition: var(--transition);
+    }
+
+    .team-card:hover .team-img img {
+      filter: grayscale(0%);
+      transform: scale(1.05);
+    }
+
+    .team-info {
+      padding: 24px;
+      text-align: center;
+    }
+
+    .team-role {
+      font-size: 14px;
+      color: var(--secondary);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      background: #0f0f0f;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .test-card {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .test-text {
+      font-size: 24px;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      color: #eee;
+      margin-bottom: 32px;
+    }
+
+    .test-author {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .test-author img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    /* Info Section */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .info-box {
+      background: var(--card);
+      padding: 48px;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+    }
+
+    .hours-list {
+      list-style: none;
+      margin-top: 32px;
+    }
+
+    .hours-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .hours-item:last-child {
+      border: none;
+    }
+
+    .map-container {
+      height: 100%;
+      min-height: 450px;
+      border-radius: 24px;
+      overflow: hidden;
+      filter: grayscale(1) invert(0.9) contrast(1.2) brightness(0.8);
+    }
+
+    /* Footer */
+    footer {
+      padding: 100px 0 40px;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 64px;
+      margin-bottom: 80px;
+    }
+
+    .footer-logo {
+      font-size: 28px;
+      margin-bottom: 24px;
+      display: inline-block;
+    }
+
+    .footer-desc {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 16px;
+    }
+
+    .social-link {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      transition: var(--transition);
+    }
+
+    .social-link:hover {
+      border-color: var(--secondary);
+      color: var(--secondary);
+      transform: translateY(-3px);
+    }
+
+    .footer-links h4 {
+      margin-bottom: 24px;
+      font-size: 18px;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links ul li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links ul li a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-links ul li a:hover {
+      color: #fff;
+      transform: translateX(5px);
+      display: inline-block;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 40px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* WhatsApp Float */
+    .wa-float {
+      position: fixed;
+      bottom: 32px;
+      right: 32px;
+      z-index: 100;
+      background: #25D366;
+      width: 60px;
+      height: 60px;
+      border-radius: 30px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      box-shadow: 0 8px 32px rgba(37, 211, 102, 0.3);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.1) rotate(5deg);
+    }
+
+    /* Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: 1s cubic-bezier(0.2, 1, 0.3, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 1024px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 250px);
+      }
+
+      .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      section {
+        padding: 80px 0;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header id="header">
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">Barbearia<span>Barba de Respeito</span></a>
+        <div class="nav-links">
+          <a href="#sobre">Sobre</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#equipe">Equipe</a>
+          <a href="#contato">Contato</a>
+          <a href="#agendar" class="btn btn-primary">Agendar Agora</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <span class="section-tag" style="color: var(--secondary)">Est. 2018</span>
+          <h1>Onde <span class="serif">Estilo</span> Encontra Tradição.</h1>
+          <p>Múltiplas gerações de experiência em cortes clássicos e barbas impecáveis. Oferecemos mais do que um corte, proporcionamos uma experiência de confiança.</p>
+          <div class="hero-btns">
+            <a href="#agendar" class="btn btn-primary">Reservar Horário</a>
+            <a href="#servicos" class="btn btn-outline">Ver Serviços</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="reveal">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 80px; align-items: center;">
+          <div style="position: relative;">
+            <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1200&q=85" alt="Atendimento na Barbearia Barba de Respeito" loading="lazy" style="width: 100%; border-radius: 24px; box-shadow: 40px 40px 0px var(--card);">
+            <div style="position: absolute; bottom: -20px; right: -20px; background: var(--secondary); color: var(--primary); padding: 24px; border-radius: 12px; font-weight: 800;">
+              15+ Anos de Experiência
+            </div>
+          </div>
+          <div>
+            <span class="section-tag">A Barbearia</span>
+            <h2 class="section-title">Elevamos sua autoestima através da maestria.</h2>
+            <p class="section-desc">A Barbearia Barba de Respeito nasceu para oferecer cortes de qualidade, atendimento diferenciado e uma experiência única para cada cliente. Aqui, cada detalhe — do café premium ao fio da navalha — é pensado para sua satisfação.</p>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px;">
+              <div>
+                <h4 style="color: var(--secondary); margin-bottom: 8px;">Tradição</h4>
+                <p style="color: var(--muted); font-size: 14px;">Técnicas de toalha quente e navalha passada à mão.</p>
+              </div>
+              <div>
+                <h4 style="color: var(--secondary); margin-bottom: 8px;">Visagismo</h4>
+                <p style="color: var(--muted); font-size: 14px;">Estudos de rosto para o corte que melhor se adapta a você.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="reveal">
+      <div class="container">
+        <span class="section-tag" style="text-align: center;">Vibe Central</span>
+        <h2 class="section-title" style="text-align: center;">Ambiente e Estilo</h2>
+        <p class="section-desc" style="text-align: center; margin-inline: auto;">Confira alguns de nossos trabalhos e conheça nosso espaço exclusivo.</p>
+
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=1200&q=85" alt="Interior da Barbearia Barba de Respeito" loading="lazy"></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=85" alt="Corte masculino" loading="lazy"></div>
+          <div class="gallery-item"><img src="https://blog.dachtoalhas.com.br/wp-content/uploads/2020/10/conquistar-cliente-salao-barbearia.jpg" alt="Detalhes do atendimento" loading="lazy"></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=85" alt="Produtos para barba" loading="lazy"></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=1200&q=85" alt="Ambiente da barbearia" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="reveal" style="background: linear-gradient(to bottom, transparent, #0f0f0f, transparent);">
+      <div class="container">
+        <span class="section-tag">Preços e Serviços</span>
+        <h2 class="section-title">Maestria em cada detalhe.</h2>
+        <p class="section-desc">Selecione o serviço ideal para o seu momento. Todos os serviços incluem café cortesia e toalha quente.</p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <span class="service-price">R$ 75</span>
+            </div>
+            <h3>Corte Signature</h3>
+            <p style="color: var(--muted)">Corte completo com lavagem premium, finalização com pomada importada e massagem capilar.</p>
+            <a href="#agendar" style="color: var(--secondary); font-weight: 600; text-decoration: none;">Reservar agora &rarr;</a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                </svg>
+              </div>
+              <span class="service-price">R$ 60</span>
+            </div>
+            <h3>Barba Royal</h3>
+            <p style="color: var(--muted)">O clássico ritual da toalha quente, navalha higienizada e óleos de hidratação premium.</p>
+            <a href="#agendar" style="color: var(--secondary); font-weight: 600; text-decoration: none;">Reservar agora &rarr;</a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                </svg>
+              </div>
+              <span class="service-price">R$ 120</span>
+            </div>
+            <h3>Combo Barba de Respeito</h3>
+            <p style="color: var(--muted)">Nossa experiência completa: Corte Signature + Barba Royal com desconto exclusivo.</p>
+            <a href="#agendar" style="color: var(--secondary); font-weight: 600; text-decoration: none;">Reservar agora &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipe -->
+    <section id="equipe" class="reveal">
+      <div class="container">
+        <span class="section-tag" style="text-align: center;">Mestre Artesãos</span>
+        <h2 class="section-title" style="text-align: center;">Conheça seu Barbeiro</h2>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="team-img"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=85" alt="Ricardo, barbeiro fundador" loading="lazy"></div>
+            <div class="team-info">
+              <span class="team-role">Fundador & Master</span>
+              <h3>Ricardo Silva</h3>
+              <p style="color: var(--muted); margin-top: 8px;">Especialista em cortes clássicos há mais de 20 anos.</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-img"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85" alt="Felipe, especialista em fade" loading="lazy"></div>
+            <div class="team-info">
+              <span class="team-role">Especialista Fade</span>
+              <h3>Felipe Mendes</h3>
+              <p style="color: var(--muted); margin-top: 8px;">Referências modernas e desenhos artísticos.</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-img"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85" alt="Bruno, especialista em barba" loading="lazy"></div>
+            <div class="team-info">
+              <span class="team-role">Barboterapeuta</span>
+              <h3>Bruno Lima</h3>
+              <p style="color: var(--muted); margin-top: 8px;">Maestria nos rituais de cuidado com a barba.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials reveal">
+      <div class="container">
+        <div class="test-card">
+          <svg width="48" height="48" fill="var(--secondary)" style="opacity: 0.3; margin-bottom: 32px;" viewBox="0 0 24 24">
+            <path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H16.017C15.4647 8 15.017 8.44772 15.017 9V12M10.017 21L10.017 18C10.017 16.8954 9.12157 16 8.017 16H5.017C4.46472 16 4.017 15.5523 4.017 15V9C4.017 8.44772 4.46472 8 5.017 8H8.017C8.56928 8 9.017 8.44772 9.017 9V12" />
+          </svg>
+          <p class="test-text">"Ambiente espetacular, atendimento impecável e um corte sempre perfeito. A melhor barbearia de Blumenau, sem dúvidas."</p>
+          <div class="test-author">
+            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=85" alt="Cliente Rafael Costa" loading="lazy">
+            <div style="text-align: left;">
+              <h5 style="font-weight: 700;">Rafael Costa</h5>
+              <span style="color: var(--muted); font-size: 13px;">Cliente Mensalista</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localização & Agenda -->
+    <section id="contato" class="reveal">
+      <div class="container">
+        <div class="info-grid">
+          <div class="info-box" id="agendar">
+            <span class="section-tag">Agende agora</span>
+            <h2 style="margin-bottom: 24px;">Garanta seu lugar.</h2>
+            <form id="agendarForm">
+              <input type="text" placeholder="Seu nome" required style="width:100%; padding: 14px; background: #222; border: 1px solid var(--border); border-radius: 8px; color: #fff; margin-bottom: 16px; outline: none;">
+              <select required style="width:100%; padding: 14px; background: #222; border: 1px solid var(--border); border-radius: 8px; color: #fff; margin-bottom: 16px; outline: none;">
+                <option value="">Selecione o Serviço</option>
+                <option>Corte Signature</option>
+                <option>Barba Royal</option>
+                <option>Combo Barba de Respeito</option>
+              </select>
+              <input type="date" required style="width:100%; padding: 14px; background: #222; border: 1px solid var(--border); border-radius: 8px; color: #fff; margin-bottom: 24px; outline: none;">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Confirmar Agendamento</button>
+            </form>
+
+            <ul class="hours-list">
+              <li class="hours-item"><span>Segunda - Sexta</span> <span>09:00 - 20:00</span></li>
+              <li class="hours-item"><span>Sábado</span> <span>08:00 - 18:00</span></li>
+              <li class="hours-item" style="color: var(--secondary)"><span>Domingo</span> <span>Fechado</span></li>
+            </ul>
+          </div>
+
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps?q=Rua%20Marechal%20Deodoro%2C%20357%2C%20Velha%2C%20Blumenau%20-%20SC&output=embed" title="Mapa da Barbearia Barba de Respeito em Blumenau" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#" class="logo footer-logo">Barba de <span>Respeito</span></a>
+          <p class="footer-desc">A excelência em barbearia clássica e moderna desde 2018. Sua melhor versão começa aqui.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg></a>
+            <a href="#" class="social-link"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.791-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#equipe">Equipe</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="https://wa.me/5547999999999" target="_blank" rel="noopener">(47) 99999-9999</a></li>
+            <li><a href="mailto:contato@barbaderespeito.com.br">contato@barbaderespeito.com.br</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Rua+Marechal+Deodoro,+357,+Velha,+Blumenau+-+SC" target="_blank" rel="noopener">Rua Marechal Deodoro, 357</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Rua+Marechal+Deodoro,+357,+Velha,+Blumenau+-+SC" target="_blank" rel="noopener">Velha - Blumenau/SC</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacidade</a></li>
+            <li><a href="#">Termos de Uso</a></li>
+            <li><a href="#" id="adminLoginLink">Área Restrita</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 Barbearia Barba de Respeito. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5547999999999?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." class="wa-float" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+    <svg width="32" height="32" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.012 2c-5.508 0-9.987 4.479-9.987 9.988 0 1.751.451 3.456 1.309 4.965l-1.334 5.047 5.166-1.328c1.458.795 3.097 1.213 4.76 1.214h.004c5.508 0 9.988-4.479 9.988-9.988 0-2.659-1.035-5.161-2.915-7.042-1.88-1.88-4.382-2.914-7.041-2.914zM12.012 2c-5.508 0-9.987 4.479-9.987 9.988 0 1.751.451 3.456 1.309 4.965l-1.334 5.047 5.166-1.328c1.458.795 3.097 1.213 4.76 1.214h.004c5.508 0 9.988-4.479 9.988-9.988 0-2.659-1.035-5.161-2.915-7.042-1.88-1.88-4.382-2.914-7.041-2.914z" />
+    </svg>
+  </a>
+
+  <!-- Admin Overlay (Hidden by Default) -->
+  <div id="adminPanel" style="display: none; position: fixed; inset: 0; background: var(--bg); z-index: 2000; overflow-y: auto;">
+    <div style="display: flex; height: 100vh;">
+      <aside style="width: 260px; background: #000; padding: 40px 24px; border-right: 1px solid var(--border); display: flex; flex-direction: column;">
+        <h2 class="logo" style="margin-bottom: 48px;">ADMIN <span>BARBA DE RESPEITO</span></h2>
+        <nav style="display: flex; flex-direction: column; gap: 8px; flex: 1;">
+          <a href="#admin/dashboard" style="padding: 12px; color: var(--secondary); background: rgba(245, 171, 86, 0.1); border-radius: 8px; text-decoration: none;">Dashboard</a>
+          <a href="#admin/agenda" style="padding: 12px; color: var(--muted); text-decoration: none;">Agenda</a>
+          <a href="#admin/clientes" style="padding: 12px; color: var(--muted); text-decoration: none;">Clientes</a>
+          <a href="#" id="exitAdmin" style="padding: 12px; color: #ff4444; text-decoration: none; margin-top: auto;">Sair do Painel</a>
+        </nav>
+      </aside>
+      <main style="flex: 1; padding: 40px; background: #0a0a0a;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px;">
+          <h2>Visão Geral</h2>
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <div style="background: var(--card); padding: 8px 16px; border-radius: 20px; border: 1px solid var(--border);">14 de Maio, 2024</div>
+            <div style="width: 40px; height: 40px; background: var(--secondary); border-radius: 50%;"></div>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-bottom: 40px;">
+          <div style="background: var(--card); padding: 24px; border-radius: 16px; border: 1px solid var(--border);">
+            <p style="color: var(--muted); font-size: 14px;">Receita Hoje</p>
+            <h3 style="font-size: 28px; margin-top: 8px;">R$ 1.450,00</h3>
+            <span style="color: #4ade80; font-size: 12px;">+12% vs ontem</span>
+          </div>
+          <div style="background: var(--card); padding: 24px; border-radius: 16px; border: 1px solid var(--border);">
+            <p style="color: var(--muted); font-size: 14px;">Agendamentos</p>
+            <h3 style="font-size: 28px; margin-top: 8px;">18</h3>
+            <span style="color: #4ade80; font-size: 12px;">6 concluídos</span>
+          </div>
+          <div style="background: var(--card); padding: 24px; border-radius: 16px; border: 1px solid var(--border);">
+            <p style="color: var(--muted); font-size: 14px;">Novos Clientes</p>
+            <h3 style="font-size: 28px; margin-top: 8px;">4</h3>
+            <span style="color: #4ade80; font-size: 12px;">+2 hoje</span>
+          </div>
+          <div style="background: var(--card); padding: 24px; border-radius: 16px; border: 1px solid var(--border);">
+            <p style="color: var(--muted); font-size: 14px;">Ticket Médio</p>
+            <h3 style="font-size: 28px; margin-top: 8px;">R$ 80,50</h3>
+            <span style="color: var(--secondary); font-size: 12px;">Estável</span>
+          </div>
+        </div>
+
+        <div style="background: var(--card); border-radius: 20px; border: 1px solid var(--border); overflow: hidden;">
+          <div style="padding: 24px; border-bottom: 1px solid var(--border);">
+            <h3 style="font-size: 18px;">Próximos Clientes</h3>
+          </div>
+          <table style="width: 100%; border-collapse: collapse; text-align: left;">
+            <thead>
+              <tr style="background: rgba(255,255,255,0.02);">
+                <th style="padding: 16px 24px; color: var(--muted); font-weight: 500;">Horário</th>
+                <th style="padding: 16px 24px; color: var(--muted); font-weight: 500;">Cliente</th>
+                <th style="padding: 16px 24px; color: var(--muted); font-weight: 500;">Serviço</th>
+                <th style="padding: 16px 24px; color: var(--muted); font-weight: 500;">Barbeiro</th>
+                <th style="padding: 16px 24px; color: var(--muted); font-weight: 500;">Status</th>
+              </tr>
+            </thead>
+            <tbody id="adminAppointmentsBody" style="color: #ddd;">
+              <!-- Repopulated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      // Data Mocking
+      const MOCK_DATA = [{
+          time: '14:00',
+          client: 'Nathan Silva',
+          service: 'Corte Signature',
+          barber: 'Ricardo Silva',
+          status: 'Confirmado'
+        },
+        {
+          time: '14:45',
+          client: 'Rafael Costa',
+          service: 'Barba Royal',
+          barber: 'Bruno Lima',
+          status: 'Em andamento'
+        },
+        {
+          time: '15:30',
+          client: 'Camila Rodrigues',
+          service: 'Combo Barba de Respeito',
+          barber: 'Felipe Mendes',
+          status: 'Pendente'
+        },
+        {
+          time: '16:15',
+          client: 'Bruno Almeida',
+          service: 'Corte Signature',
+          barber: 'Ricardo Silva',
+          status: 'Pendente'
+        },
+        {
+          time: '17:00',
+          client: 'Larissa Mendes',
+          service: 'Corte Tradicional',
+          barber: 'Felipe Mendes',
+          status: 'Pendente'
+        }
+      ];
+
+      // Init & Header Scroll Effect
+      const header = document.getElementById('header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      });
+
+      // Reveal Animations
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, {
+        threshold: 0.1
+      });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      // Admin Management
+      const adminLoginLink = document.getElementById('adminLoginLink');
+      const adminPanel = document.getElementById('adminPanel');
+      const exitAdmin = document.getElementById('exitAdmin');
+      const appointmentTable = document.getElementById('adminAppointmentsBody');
+
+      function renderAppointments() {
+        appointmentTable.innerHTML = MOCK_DATA.map(item => `
+          <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+            <td style="padding: 16px 24px;">${item.time}</td>
+            <td style="padding: 16px 24px; font-weight: 600;">${item.client}</td>
+            <td style="padding: 16px 24px;">${item.service}</td>
+            <td style="padding: 16px 24px;">${item.barber}</td>
+            <td style="padding: 16px 24px;">
+              <span style="padding: 4px 12px; border-radius: 20px; font-size: 11px; background: ${
+                item.status === 'Confirmado' ? 'rgba(74, 222, 128, 0.1)' :
+                item.status === 'Em andamento' ? 'rgba(245, 171, 86, 0.1)' : 'rgba(255,255,255,0.05)'
+              }; color: ${
+                item.status === 'Confirmado' ? '#4ade80' :
+                item.status === 'Em andamento' ? '#f5ab56' : '#aaa'
+              };">
+                ${item.status}
+              </span>
+            </td>
+          </tr>
+        `).join('');
+      }
+
+      adminLoginLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        const pass = prompt('Modo Administrador: Digite a senha (padrao: admin):');
+        if (pass === 'admin') {
+          adminPanel.style.display = 'block';
+          document.body.style.overflow = 'hidden';
+          renderAppointments();
+        } else {
+          alert('Acesso negado.');
+        }
+      });
+
+      exitAdmin.addEventListener('click', (e) => {
+        e.preventDefault();
+        adminPanel.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      });
+
+      // Booking Form: envia o pedido de agendamento diretamente para o WhatsApp.
+      document.getElementById('agendarForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const [nameInput, serviceSelect, dateInput] = e.target.querySelectorAll('input, select');
+        const date = new Date(`${dateInput.value}T12:00:00`).toLocaleDateString('pt-BR');
+        const message = `Olá! Meu nome é ${nameInput.value}. Gostaria de agendar ${serviceSelect.value} para ${date}.`;
+        window.open(`https://wa.me/5547999999999?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+      });
+
+    })();
+
+  </script>
+</body>
+
+</html>
